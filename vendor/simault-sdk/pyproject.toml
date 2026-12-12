@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simault"
+version = "0.1.0"
+description = "Python agent SDK for Simault (Ed25519/RSA sign-in, X25519 token binding, end-to-end sealed secrets, key rotation, and Kubernetes pod attestation)."
+requires-python = ">=3.10"
+dependencies = ["cryptography>=48.0.1"]
+license = { text = "Apache-2.0" }
+authors = [{ name = "Simault", email = "hello@simault.com" }]
+keywords = ["simault", "secrets", "vault", "ed25519", "x25519", "kubernetes", "openshift"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security :: Cryptography",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/simault/simault"
+Repository = "https://github.com/simault/simault"
+Issues = "https://github.com/simault/simault/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["simault*"]
+
+[tool.setuptools.package-data]
+simault = ["py.typed"]

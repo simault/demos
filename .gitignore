@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+dist/
+build/
+
+# Simault runtime / ephemeral secrets (never commit keys or runtime logs!)
+.runtime/
+*.pem
+*.key
+master-key*
+.env
+logs/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
