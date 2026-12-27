@@ -1,0 +1,23 @@
+{
+  "simault-everywhere-guard": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./hooks/simault-gate.mjs",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "run_command|.*simault-everywhere.*|ask_specialist_llm|list_pull_requests|comment_pull_request|probe_secret_scrub|read_ledger_balances|deploy_production|list_deployments",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/simault-gate.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
