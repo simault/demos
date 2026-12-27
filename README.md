@@ -14,23 +14,28 @@ This repository contains end-to-end, runnable reference workflows demonstrating 
 
 ---
 
-## 🚀 Quickstart (60 Seconds, Zero External API Keys Required)
+## 🚀 Quickstart (Zero External API Keys Required)
 
-1. **Start Simault** (via the [2-minute Quickstart](https://github.com/simault/releases) or an existing local deployment) and ensure the `simault` CLI binary is on your `PATH`:
+1. **Download Simault `v0.1.0`** for your platform from [simault/releases](https://github.com/simault/releases/releases) (`simault-0.1.0-<os>-<arch>.tar.gz`) and extract it. You also need Java 21, Python 3.10+ and `mongod` (MongoDB Community 8.0).
+
+2. **Run the demo.** It starts its own temporary MongoDB and Simault, and stops both at the end:
    ```bash
    git clone https://github.com/simault/demos.git
    cd demos/indian-lending-langgraph
 
-   # Connects to a running Simault instance ($SIMAULT_URL + $VAULT_ADMIN_API_KEY)
-   # or boots a self-contained local stack when SIMAULT_JAR & MONGOD_BIN are set:
-   ./run_demo.sh
+   SIMAULT_JAR=/path/to/simault-0.1.0-<os>-<arch>/simault.jar \
+   SIMAULT_CLI_BIN=/path/to/simault-0.1.0-<os>-<arch>/bin/simault \
+   ./run_demo.sh --self-contained
    ```
+   Expect `Security & RBI Drills Passed   : 6/6` at the end. If `mongod` isn't on your `PATH`, set `MONGOD_BIN`.
 
-2. **Optional — Run with a Live OpenAI / Azure OpenAI Model:**
-   By default, the demo includes a deterministic local OpenAI-compatible underwriting server alongside mock India Stack DPI endpoints so it runs offline anywhere. Pass `OPENAI_API_KEY=sk-... ./run_demo.sh` to route LangChain's `ChatOpenAI` through `simault proxy` to live OpenAI (`gpt-4o-mini` / `gpt-4o`) — still with **zero raw keys inside Python memory**.
+   > The [Docker quickstart](https://github.com/simault/releases) can't run this demo: it uses production mode, which refuses the demo's local (loopback) identity provider.
+
+3. **Optional — Run with a Live OpenAI / Azure OpenAI Model:**
+   By default, the demo includes a deterministic local OpenAI-compatible underwriting server alongside mock India Stack DPI endpoints so it runs offline anywhere. Set `OPENAI_API_KEY` on the same command to route LangChain's `ChatOpenAI` through `simault proxy` to live OpenAI (`gpt-4o-mini` / `gpt-4o`) — still with **zero raw keys inside Python memory**.
 
 ---
 
 ## 📜 License
 
-Apache License 2.0 — see [LICENSE](./LICENSE).
+The demos, and the copy of the Simault Python SDK in [`vendor/`](./vendor/simault-sdk), are under the Apache License 2.0; see [LICENSE](./LICENSE). Simault Core itself is source-available under [MITNC-1.0](https://github.com/simault/releases/blob/main/LICENSE).
