@@ -46,8 +46,8 @@ flowchart LR
 
 ### Prerequisites
 
-- **Java 21**, **Go 1.24+**, **Node.js 20+**, `curl`, `openssl`
-- Local `simault` CLI & server JAR (auto-detected from sibling `../simault/` or via `SIMAULT_CLI` / `SIMAULT_JAR`), plus `mongod` on `PATH` / `~/.embedmongo` — **or** export `SIMAULT_URL` + `VAULT_ADMIN_API_KEY` to attach to an already-running local Simault.
+- **Java 25.0.4 or later**, **Go 1.24+**, **Node.js 20+**, `curl`, `openssl`
+- Local `simault` CLI & server JAR (auto-detected from sibling `../simault/` or via `SIMAULT_CLI` / `SIMAULT_JAR`), plus `mongod` (MongoDB Community 9.0) on `PATH` / `~/.embedmongo` — **or** export `SIMAULT_URL` + `VAULT_ADMIN_API_KEY` to attach to an already-running local Simault.
 - **Google Antigravity (`agy`)** for interactive sessions (plugin validated with `agy plugin validate --strict`).
 
 ### 1. Start the full 6-plane stack

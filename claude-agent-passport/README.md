@@ -44,8 +44,8 @@ The run has five acts:
 
 ## Run it
 
-You need Python 3.10+, Java 21, and the `simault` CLI and `simault.jar` from
-[simault/releases](https://github.com/simault/releases). For MongoDB, either `mongod` on `PATH`
+You need Python 3.10+, Java 25.0.4 or later, and the `simault` CLI and `simault.jar` from
+[simault/releases](https://github.com/simault/releases). For MongoDB 9.0, either `mongod` on `PATH`
 or podman/docker.
 
 ```bash
