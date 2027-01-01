@@ -63,7 +63,7 @@ flowchart TD
 ### Prerequisites
 - Python 3.10+
 - [`simault` CLI binary](https://github.com/simault/releases/releases) on `PATH` (or `SIMAULT_CLI_BIN=/path/to/simault`)
-- For `--self-contained` (recommended): Java 21, `mongod` (MongoDB Community 8.0) and `simault.jar` from the [`v0.1.0` bundle](https://github.com/simault/releases/releases), which also holds the CLI in `bin/`
+- For `--self-contained` (recommended): Java 25.0.4 or later, `mongod` (MongoDB Community 9.0) and `simault.jar` from the [`v1.1.0` bundle](https://github.com/simault/releases/releases), which also holds the CLI in `bin/`
 - Otherwise: a running **Simault** server in development mode with `VAULT_TENANTS_MULTI_TENANT=true`
 
 > **Note on Localhost WAG JWKS Fetching:** Simault's production SSRF guard (`VAULT_ENVIRONMENT=production`) blocks `http://127.0.0.1` `jwksUri` endpoints so tenants cannot probe loopback services. Because this single-machine demo hosts a local mock Bank IdP & SPIFFE bundle on `127.0.0.1`, run Simault with `VAULT_ENVIRONMENT=development` (token binding and default-deny policies stay on in every mode).

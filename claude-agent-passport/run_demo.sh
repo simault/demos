@@ -95,7 +95,7 @@ if [ "$SELF_CONTAINED" -eq 1 ]; then
     fi
     MONGO_CONTAINER="claude-passport-mongo-$MONGO_PORT"
     echo "[stack] Starting MongoDB in a container on 127.0.0.1:$MONGO_PORT ..."
-    "$CONTAINER_CLI" run -d --rm --name "$MONGO_CONTAINER" -p "127.0.0.1:$MONGO_PORT:27017" docker.io/library/mongo:8.0 >/dev/null
+    "$CONTAINER_CLI" run -d --rm --name "$MONGO_CONTAINER" -p "127.0.0.1:$MONGO_PORT:27017" docker.io/library/mongo:9.0.9 >/dev/null
   fi
   for _ in $(seq 1 60); do
     nc -z 127.0.0.1 "$MONGO_PORT" >/dev/null 2>&1 && break
