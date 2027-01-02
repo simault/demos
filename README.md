@@ -54,4 +54,4 @@ Simault gives every AI agent its own identity, adds credentials on the way so th
 
 ## 📜 License
 
-The demos, and the copy of the Simault Python SDK in [`vendor/`](./vendor/simault-sdk), are under the Apache License 2.0; see [LICENSE](./LICENSE). Simault Core itself is source-available under [BUSL-1.1](https://github.com/simault/releases/blob/main/LICENSE).
+The demos are under the Apache License 2.0; see [LICENSE](./LICENSE). The Simault Python SDK they install is under `MIT`. Simault Core itself is source-available under [BUSL-1.1](https://github.com/simault/releases/blob/main/LICENSE).
