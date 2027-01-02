@@ -1,4 +1,4 @@
-../vendor/simault-sdk
+simault @ https://github.com/simault/releases/releases/download/v1.1.0/simault-1.1.0-py3-none-any.whl#sha256=dd60454e860d334ceb27398a323ffabb808b0c7427a393872a7084466c4de970
 cryptography>=48.0.1
 httpx>=0.27.0
 langchain-core>=0.3.30
